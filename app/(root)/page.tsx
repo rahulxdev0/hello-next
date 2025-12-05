@@ -1,14 +1,13 @@
-import Header from "@/components/Header";
-import Link from "next/link";
-import React from "react";
+"use client";
+import { useState } from "react";
 
 const Home = () => {
-  console.log('what kind of compoennt is this?')
+
   return (
     <>
-      <Header />
-      <div>Hello world kaise </div>
-      <Link href="/about">About</Link>
+      <div className="w-full flex flex-1 items-center justify-center h-full min-h-[100vh] flex-col">
+        <h1>hello world</h1>
+      </div>
     </>
   );
 };
